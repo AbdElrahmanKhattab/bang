@@ -68,7 +68,7 @@ function AnimatedHeadline() {
 }
 
 const FRAME_COUNT = 121;
-const FRAME_PATH = (i: number) => `/demos/Big_Bang_Origin/frames/frame_${String(i).padStart(4, "0")}.jpg`;
+const FRAME_PATH = (i: number) => `/frames/frame_${String(i).padStart(4, "0")}.jpg`;
 
 type SpecRow = {
   label: string;

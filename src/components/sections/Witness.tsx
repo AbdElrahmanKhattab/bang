@@ -5,7 +5,7 @@ import { EyebrowBadge } from "@/components/ui/EyebrowBadge";
 
 const FRAME_COUNT = 97;
 const FRAME_PATH = (i: number) =>
-  `/demos/Big_Bang_Origin/frames-2/frame_${String(i).padStart(4, "0")}.jpg`;
+  `/frames-2/frame_${String(i).padStart(4, "0")}.jpg`;
 
 type SpecRow = {
   label: string;
